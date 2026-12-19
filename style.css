@@ -1,0 +1,16 @@
+:root { --bg:#120c08; --panel:#2a1d14; --gold:#ffd23f; --text:#f3e6d3; --muted:#c7b299; --dim:#8a7560; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+a { color: var(--gold); }
+h1 { color: var(--gold); font-size: 40px; line-height: 1.1; margin: 16px 0 4px; text-shadow: 3px 3px 0 #7a3d12; }
+h2 { color: var(--gold); font-size: 20px; margin-top: 36px; }
+.lead { color: var(--muted); font-size: 18px; }
+.icon { width: 112px; height: 112px; border-radius: 25px; image-rendering: pixelated; }
+nav { display: flex; gap: 18px; font-size: 14px; margin-bottom: 24px; }
+.shots { display: flex; gap: 12px; overflow-x: auto; margin: 24px 0; }
+.shots img { height: 420px; border-radius: 12px; border: 3px solid var(--panel); }
+.panel { background: var(--panel); border: 3px solid var(--gold); border-radius: 4px; padding: 16px 20px; margin: 20px 0; }
+.badge { display:inline-block; background: var(--gold); color: var(--bg); font-weight: 800; padding: 10px 18px; border-radius: 6px; text-decoration: none; }
+small, .muted { color: var(--dim); }
+li { margin-bottom: 6px; }
